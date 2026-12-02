@@ -121,4 +121,4 @@ with gr.Blocks() as demo:
         outputs=[question, answer]
     )
 
-demo.launch()
+demo.launch(server_name="0.0.0.0")
