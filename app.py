@@ -121,4 +121,4 @@ with gr.Blocks() as demo:
         outputs=[question, answer]
     )
 
-demo.lauch()
+demo.launch()
